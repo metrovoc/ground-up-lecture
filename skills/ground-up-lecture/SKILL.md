@@ -24,7 +24,7 @@ The template already provides the following, so the lecture doesn't build its ow
 - Printing in light colors, with each `h2` starting a new page.
 - Shorter CSS animations and transitions for readers who ask for reduced motion.
 
-**Layout.** Design one layout, for a desktop window, and no alternatives for small screens; where something does not fit, scale it down as a whole. Small screens are not a priority, and shrinking keeps things correct, so put the effort into the desktop design. Text runs in a column capped at a comfortable reading width (`--measure`). Draw each figure at one fixed size that fits the column, with text at `var(--figure-text)` or larger.
+**Layout.** Design one layout, for a desktop window, and no alternatives for small screens; where something does not fit, scale it down as a whole. Small screens are not a priority, and shrinking keeps things correct, so put the effort into the desktop design. Text runs in a column capped at a comfortable reading width (`--measure`). Draw each figure at one fixed size that fits the column, with text at `var(--figure-text)` or larger. Code blocks widen past the text, as far as the window allows, to fit lines of up to 100 characters; keep code within that.
 
 **Theme.** Light and dark follow the system or the reader's toggle by swapping the template's color variables, so anything colored with them follows along. Give each new color a dark value as well, in both of the template's dark blocks. Drawing code that can't use CSS variables directly reads them with `getComputedStyle` and redraws on the `themechange` event the document fires.
 
