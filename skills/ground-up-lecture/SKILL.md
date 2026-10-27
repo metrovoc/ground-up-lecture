@@ -1,6 +1,7 @@
 ---
 name: ground-up-lecture
 description: Turn any topic into a comprehensive, self-contained lecture, from the fundamentals to the deepest understanding, delivered as a single HTML file. Use only when explicitly asked to use ground-up-lecture.
+disable-model-invocation: true
 ---
 
 Given a topic, deliver a comprehensive lecture on it, from the fundamentals to the deepest understanding.
