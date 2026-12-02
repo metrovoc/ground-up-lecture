@@ -11,6 +11,7 @@ Given a topic, deliver a comprehensive lecture on it, from the fundamentals to t
 - No compromises on depth, breadth, or accessibility.
 - Integrate interactive exercises, each substantial and well-placed.
 - Exploit the browser boldly: imagine the most illuminating form each idea and exercise could take, then build it, however ambitious.
+- Before delivering, read and work through the whole page as a reader would, using only what it shows: data in scripts, hidden fields and anything else that exists only in the source is invisible to the reader.
 
 ## The page
 
